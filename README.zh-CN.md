@@ -14,6 +14,7 @@
 - [Metapi](https://github.com/cita-777/metapi) - 将多个 AI 中转站及兼容接口整合为统一 API 入口的元聚合网关，支持模型自动发现和成本优先路由。
 - [LiteLLM](https://github.com/BerriAI/litellm) - 提供统一多模型接口的 LLM SDK 与可部署 AI 网关，支持负载均衡、虚拟密钥、费用跟踪和安全防护。
 - [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) - 将免费额度与自定义 LLM 接口汇聚为 OpenAI 兼容 API，支持服务商故障切换、用量跟踪和密钥加密存储。
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) - 开源自托管 AI API 网关 / Token 中转站系统，基于 Go 与 React，MIT 协议，支持 OpenAI 与 Anthropic 兼容及跨协议转换、多上游密钥池与自动故障转移、RPM/TPM 限流和预付用量计费。
 
 ## AI 编程工具网关与代理
 

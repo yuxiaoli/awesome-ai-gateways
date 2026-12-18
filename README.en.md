@@ -14,6 +14,7 @@ Multi-provider gateways that consolidate model or upstream API services behind a
 - [Metapi](https://github.com/cita-777/metapi) - Meta-gateway that combines AI relay services and compatible endpoints into one API entry, with model discovery and cost-aware routing.
 - [LiteLLM](https://github.com/BerriAI/litellm) - LLM SDK and deployable AI gateway with a unified API for many providers, load balancing, virtual keys, spend tracking, and guardrails.
 - [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) - Aggregates free-tier and custom LLM endpoints behind an OpenAI-compatible API, with provider failover, usage tracking, and encrypted keys.
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 ## AI Coding Tool Gateways & Proxies
 
